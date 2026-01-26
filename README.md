@@ -9,7 +9,7 @@
 
 - 📫 How to reach me: **lumio_dev** *(Discord)*
 
-- ⚡ What I like to do: **I like so much reading, basketball...and coding of course**
+- ⚡ What I like to do: **I like reading, basketball...and coding of course**
 
 <h3 align="center">Languages and Tools:</h3>
 
